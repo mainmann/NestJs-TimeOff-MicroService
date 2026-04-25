@@ -31,7 +31,7 @@ This is a production-ready **Time-Off Microservice** that manages the complete l
 
 1. **Clone and navigate to the service:**
 ```bash
-cd timeoff-service
+cd <repo name>
 ```
 
 2. **Install dependencies:**
@@ -339,7 +339,7 @@ Tests cover:
 
 ## 📋 Outstanding Work
 
-As documented in `AGENTS.md` (parent directory), these items are in the backlog:
+As documented in `AGENTS.md` these items are in the backlog:
 
 - 📝 Write Technical Requirements Document (TRD.md)
 - 🔐 Add JWT authentication & authorization
@@ -365,12 +365,6 @@ Balance updates from HCM are applied as deltas (new - old) rather than full repl
 ### Conflict Detection
 If an HCM update would result in a negative effective balance due to pending deductions, the system marks the record as CONFLICT for manual review instead of auto-resolving.
 
-
----
-
-## 📄 License
-
-ISC
 
 ---
 
